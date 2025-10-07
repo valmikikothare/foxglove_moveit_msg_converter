@@ -4,3 +4,6 @@ node_modules/
 
 # Foxglove extension
 *.foxe
+
+# Colcon
+COLCON_IGNORE

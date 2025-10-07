@@ -1,0 +1,6 @@
+# Javascript files
+dist/
+node_modules/
+
+# Foxglove extension
+*.foxe

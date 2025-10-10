@@ -21,6 +21,7 @@
   "devDependencies": {
     "@foxglove/eslint-plugin": "2.1.0",
     "@foxglove/extension": "2.37.0",
+    "@types/gl-matrix": "^2.4.5",
     "@types/react": "18.3.25",
     "@types/react-dom": "18.3.7",
     "create-foxglove-extension": "1.0.6",
@@ -31,6 +32,7 @@
     "typescript": "5.9.3"
   },
   "dependencies": {
-    "@foxglove/schemas": "^1.8.0"
+    "@foxglove/schemas": "^1.8.0",
+    "gl-matrix": "^3.4.4"
   }
 }
